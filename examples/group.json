@@ -1,0 +1,14 @@
+{
+  "name": "Arisan Keluarga Orbit",
+  "contribution_xlm": "20",
+  "start": "2026-12-20",
+  "cadence_days": 7,
+  "seed": "full-orbit-2026",
+  "members": [
+    {"id": "mus", "name": "Mus"},
+    {"id": "alex", "name": "Alex"},
+    {"id": "sari", "name": "Sari"},
+    {"id": "budi", "name": "Budi"},
+    {"id": "rina", "name": "Rina"}
+  ]
+}
